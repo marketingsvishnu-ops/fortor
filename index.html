@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BEAST MODE FITNESS</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090909;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #111;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 900;
+    color: #ff3131;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ff3131;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    background:
+    linear-gradient(90deg,#000 20%,#0009),
+    url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48')
+    center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: clamp(45px,7vw,85px);
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+.hero h1 span {
+    color: #ff3131;
+}
+
+.hero p {
+    margin: 25px 0;
+    font-size: 18px;
+    color: #ddd;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 32px;
+    background: #ff3131;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: white;
+    color: #111;
+}
+
+section {
+    padding: 85px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: #ff3131;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 25px;
+}
+
+.workout {
+    background: #181818;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.workout:hover {
+    transform: translateY(-8px);
+}
+
+.workout img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.workout-info {
+    padding: 25px;
+}
+
+.workout h3 {
+    color: #ff3131;
+    margin-bottom: 12px;
+}
+
+.workout p {
+    color: #bbb;
+    line-height: 1.6;
+}
+
+.about {
+    background: #151515;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    color: #ccc;
+    font-size: 17px;
+}
+
+.plan {
+    background: #181818;
+    padding: 35px 25px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+.plan.featured {
+    border: 2px solid #ff3131;
+}
+
+.plan h3 {
+    font-size: 25px;
+    color: #ff3131;
+}
+
+.price {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+.plan p {
+    color: #bbb;
+    margin: 15px;
+}
+
+.plan .btn {
+    margin-top: 20px;
+}
+
+.contact {
+    background: #151515;
+    text-align: center;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 16px;
+    margin: 10px 0;
+    background: #252525;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 5px;
+}
+
+footer {
+    background: #050505;
+    text-align: center;
+    padding: 30px;
+    color: #888;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BEAST MODE</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#workouts">Workouts</a>
+        <a href="#about">About</a>
+        <a href="#plans">Plans</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>NO PAIN.<br>NO <span>LIMITS.</span></h1>
+        <p>Push your limits. Build your body. Become the strongest version of yourself.</p>
+        <a href="#plans" class="btn">START YOUR JOURNEY</a>
+    </div>
+</div>
+
+<section id="workouts">
+    <h2 class="section-title">OUR <span>WORKOUTS</span></h2>
+
+    <div class="grid">
+        <div class="workout">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61" alt="Weight training">
+            <div class="workout-info">
+                <h3>Weight Training</h3>
+                <p>Build strength and muscle with professional equipment.</p>
+            </div>
+        </div>
+
+        <div class="workout">
+            <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb" alt="Cardio workout">
+            <div class="workout-info">
+                <h3>Cardio Training</h3>
+                <p>Improve endurance and boost your fitness levels.</p>
+            </div>
+        </div>
+
+        <div class="workout">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438" alt="Personal training">
+            <div class="workout-info">
+                <h3>Personal Training</h3>
+                <p>Get expert coaching and personalized fitness plans.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">ABOUT <span>US</span></h2>
+    <p>
+        Welcome to Beast Mode Fitness. We help people transform their
+        bodies and minds through expert coaching, modern equipment,
+        powerful workouts and a motivating environment.
+        Your fitness journey starts here!
+    </p>
+</section>
+
+<section id="plans">
+    <h2 class="section-title">MEMBERSHIP <span>PLANS</span></h2>
+
+    <div class="grid">
+        <div class="plan">
+            <h3>BASIC</h3>
+            <div class="price">AED 99</div>
+            <p>Gym Access</p>
+            <p>Locker Facility</p>
+            <p>Basic Equipment</p>
+            <a href="#contact" class="btn">JOIN NOW</a>
+        </div>
+
+        <div class="plan featured">
+            <h3>PRO</h3>
+            <div class="price">AED 199</div>
+            <p>Full Gym Access</p>
+            <p>Group Classes</p>
+            <p>Fitness Assessment</p>
+            <a href="#contact" class="btn">JOIN NOW</a>
+        </div>
+
+        <div class="plan">
+            <h3>ELITE</h3>
+            <div class="price">AED 299</div>
+            <p>All Pro Benefits</p>
+            <p>Personal Trainer</p>
+            <p>Custom Workout Plan</p>
+            <a href="#contact" class="btn">JOIN NOW</a>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">CONTACT <span>US</span></h2>
+
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button class="btn" type="submit">SEND MESSAGE</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 BEAST MODE FITNESS | ALL RIGHTS RESERVED</p>
+</footer>
+
+<script>
+function submitForm(event) {
+    event.preventDefault();
+    alert("Thank you for contacting Beast Mode Fitness!");
+    event.target.reset();
+}
+</script>
+
+</body>
+</html>
